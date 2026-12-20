@@ -17,5 +17,10 @@ Estou buscando minha primeira oportunidade em tecnologia — estágio, jovem apr
 - IA generativa (UNICARIOCA)
 - Excel / Pacote Office
 
+## Projetos
+- [controle-gastos-python](https://github.com/danielpm-code/controle-gastos-python) — controle de gastos pelo terminal feito em Python
+- [api-tarefas-node](https://github.com/danielpm-code/api-tarefas-node) — API REST simples de tarefas com Node.js
+- [buscador-cep-react](https://github.com/danielpm-code/buscador-cep-react) — buscador de CEP em React usando a API do ViaCEP
+
 ## Contato
 - LinkedIn: https://www.linkedin.com/in/daniel-pacheco-monteiro-05187b378/
