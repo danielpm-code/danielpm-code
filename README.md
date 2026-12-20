@@ -1,16 +1,21 @@
-## Hi there 👋
+# Daniel Pacheco Monteiro
 
-<!--
-**danielpm-code/danielpm-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Oi, eu sou o Daniel Pacheco Monteiro, estudante de Ciência da Computação na UNICARIOCA (6º período, formatura prevista para janeiro/2028), morando no Rio de Janeiro.
 
-Here are some ideas to get you started:
+Estou buscando minha primeira oportunidade em tecnologia — estágio, jovem aprendiz ou júnior — e estudando desenvolvimento de software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## O que eu estudo / uso
+- **Linguagens:** Python, JavaScript
+- **Front-end:** React
+- **Back-end:** Node.js
+- **Banco de dados:** SQL, MongoDB
+- **Ferramentas:** Docker, Pacote Office / Excel
+- **Idiomas:** português nativo, inglês intermediário
+
+## Cursos complementares
+- Python voltado para inteligência artificial
+- IA generativa (UNICARIOCA)
+- Excel / Pacote Office
+
+## Contato
+- LinkedIn: https://www.linkedin.com/in/daniel-pacheco-monteiro-05187b378/
